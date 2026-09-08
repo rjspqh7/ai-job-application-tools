@@ -3,6 +3,7 @@
 Picture yourself spending three hours filling out repetitive job applications when your phone could be doing it while you sleep. You're copying the same information into different forms, customizing cover letters until your eyes blur, and watching your confidence drain with every automated rejection email. The brutal truth? Most job seekers need 50-100 applications just to land one interview, and doing that manually feels like a full-time job you're not getting paid for.
 
 AI job search automation tools eliminate this soul-crushing grind by applying to hundreds of positions automatically, generating ATS-optimized resumes for each role, and tracking everything in organized dashboards. You'll discover platforms offering everything from simple resume builders to complete autopilot systems that find jobs, customize applications, and submit them while you focus on actually preparing for interviews.
+- [ResumeAI](https://withresumeai.com/) — free ATS checker + open State of ATS 2026
 
 ## **[LiftmyCV](https://www.liftmycv.com)**
 
