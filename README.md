@@ -188,6 +188,10 @@ LinkedIn import pulls information directly from your profile, eliminating manual
 
 Resume optimization specialist focusing on keyword matching and ATS compatibility.
 
+## **[ResumeAI](https://withresumeai.com)**
+
+Free ATS checker plus State of ATS 2026 — which ATS 738 large employers actually use (704 portal-verified; Workday 37.9%).
+
 ![JobScan Screenshot](image/jobscan.webp)
 
 
